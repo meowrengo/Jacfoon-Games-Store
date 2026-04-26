@@ -1,0 +1,417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{640A1C7E-5770-4C1E-960A-2CC788442700}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Project</RootNamespace>
+    <AssemblyName>Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fromusercard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fromusercard.Designer.cs">
+      <DependentUpon>Fromusercard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Game2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game2K.Designer.cs">
+      <DependentUpon>Game2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameAlanWake.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameAlanWake.Designer.cs">
+      <DependentUpon>GameAlanWake.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameAsylum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameAsylum.Designer.cs">
+      <DependentUpon>GameAsylum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameBabyBlues.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameBabyBlues.Designer.cs">
+      <DependentUpon>GameBabyBlues.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameBeholder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameBeholder.Designer.cs">
+      <DependentUpon>GameBeholder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameBloodWest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameBloodWest.Designer.cs">
+      <DependentUpon>GameBloodWest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameBrotato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameBrotato.Designer.cs">
+      <DependentUpon>GameBrotato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameConrad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameConrad.Designer.cs">
+      <DependentUpon>GameConrad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameCoralIsland.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameCoralIsland.Designer.cs">
+      <DependentUpon>GameCoralIsland.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameCoreBorn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameCoreBorn.Designer.cs">
+      <DependentUpon>GameCoreBorn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameCrimeScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameCrimeScene.Designer.cs">
+      <DependentUpon>GameCrimeScene.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameDawnOf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameDawnOf.Designer.cs">
+      <DependentUpon>GameDawnOf.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameDBDResident.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameDBDResident.Designer.cs">
+      <DependentUpon>GameDBDResident.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameDBDTombRaider.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameDBDTombRaider.Designer.cs">
+      <DependentUpon>GameDBDTombRaider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameDiablo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameDiablo.Designer.cs">
+      <DependentUpon>GameDiablo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameDragon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameDragon.Designer.cs">
+      <DependentUpon>GameDragon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameFFX.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameFFX.Designer.cs">
+      <DependentUpon>GameFFX.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameFrankStone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameFrankStone.Designer.cs">
+      <DependentUpon>GameFrankStone.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameFrostpunk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameFrostpunk.Designer.cs">
+      <DependentUpon>GameFrostpunk.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameGround.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameGround.Designer.cs">
+      <DependentUpon>GameGround.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameGTA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameGTA.Designer.cs">
+      <DependentUpon>GameGTA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameHellDrive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameHellDrive.Designer.cs">
+      <DependentUpon>GameHellDrive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameHogwart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameHogwart.Designer.cs">
+      <DependentUpon>GameHogwart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameJedi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameJedi.Designer.cs">
+      <DependentUpon>GameJedi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameMechWarrior.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameMechWarrior.Designer.cs">
+      <DependentUpon>GameMechWarrior.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameNoMore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameNoMore.Designer.cs">
+      <DependentUpon>GameNoMore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameOutlaw.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameOutlaw.Designer.cs">
+      <DependentUpon>GameOutlaw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GamePartyAnimal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GamePartyAnimal.Designer.cs">
+      <DependentUpon>GamePartyAnimal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameRd2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameRd2.Designer.cs">
+      <DependentUpon>GameRd2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameRepublic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameRepublic.Designer.cs">
+      <DependentUpon>GameRepublic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameSamuel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameSamuel.Designer.cs">
+      <DependentUpon>GameSamuel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameSekiro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameSekiro.Designer.cs">
+      <DependentUpon>GameSekiro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameSims4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameSims4.Designer.cs">
+      <DependentUpon>GameSims4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameTheBlackPool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameTheBlackPool.Designer.cs">
+      <DependentUpon>GameTheBlackPool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameTheBridgeCurse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameTheBridgeCurse.Designer.cs">
+      <DependentUpon>GameTheBridgeCurse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameUntill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameUntill.Designer.cs">
+      <DependentUpon>GameUntill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GameWitchIt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GameWitchIt.Designer.cs">
+      <DependentUpon>GameWitchIt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UserIDClass.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fromusercard.resx">
+      <DependentUpon>Fromusercard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameAlanWake.resx">
+      <DependentUpon>GameAlanWake.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameAsylum.resx">
+      <DependentUpon>GameAsylum.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameBabyBlues.resx">
+      <DependentUpon>GameBabyBlues.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameBeholder.resx">
+      <DependentUpon>GameBeholder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameBloodWest.resx">
+      <DependentUpon>GameBloodWest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameConrad.resx">
+      <DependentUpon>GameConrad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameCoralIsland.resx">
+      <DependentUpon>GameCoralIsland.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameCoreBorn.resx">
+      <DependentUpon>GameCoreBorn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameCrimeScene.resx">
+      <DependentUpon>GameCrimeScene.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameDawnOf.resx">
+      <DependentUpon>GameDawnOf.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameDBDResident.resx">
+      <DependentUpon>GameDBDResident.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameDBDTombRaider.resx">
+      <DependentUpon>GameDBDTombRaider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameDiablo.resx">
+      <DependentUpon>GameDiablo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameDragon.resx">
+      <DependentUpon>GameDragon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameFFX.resx">
+      <DependentUpon>GameFFX.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameFrankStone.resx">
+      <DependentUpon>GameFrankStone.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameFrostpunk.resx">
+      <DependentUpon>GameFrostpunk.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameGround.resx">
+      <DependentUpon>GameGround.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameGTA.resx">
+      <DependentUpon>GameGTA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameHellDrive.resx">
+      <DependentUpon>GameHellDrive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameHogwart.resx">
+      <DependentUpon>GameHogwart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameJedi.resx">
+      <DependentUpon>GameJedi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameMechWarrior.resx">
+      <DependentUpon>GameMechWarrior.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameNoMore.resx">
+      <DependentUpon>GameNoMore.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameOutlaw.resx">
+      <DependentUpon>GameOutlaw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GamePartyAnimal.resx">
+      <DependentUpon>GamePartyAnimal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameRd2.resx">
+      <DependentUpon>GameRd2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameRepublic.resx">
+      <DependentUpon>GameRepublic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameSamuel.resx">
+      <DependentUpon>GameSamuel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameSekiro.resx">
+      <DependentUpon>GameSekiro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameSims4.resx">
+      <DependentUpon>GameSims4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameTheBlackPool.resx">
+      <DependentUpon>GameTheBlackPool.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameUntill.resx">
+      <DependentUpon>GameUntill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GameWitchIt.resx">
+      <DependentUpon>GameWitchIt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
